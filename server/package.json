@@ -3,7 +3,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch index.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "media": "node server/generate-media.js"
   },
   "dependencies": {
     "cloudinary": "^2.12.0",
