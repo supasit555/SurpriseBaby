@@ -24,7 +24,7 @@ export default function Gallery({ onBack }) {
   const { n, cells } = useMemo(() => heartCells(100), []);
 
   useEffect(() => {
-    fetch("/api/photos").then((r) => r.json()).then((d) => setMedia(d.media || [])).catch(() => {});
+    fetch("/media.json").then((r) => r.json()).then((d) => setMedia(d.media || [])).catch(() => {});
   }, []);
 
   useEffect(() => {
